@@ -1,0 +1,27 @@
+:root.blue {
+  /* 主题色 */
+  --color-primary: 30, 144, 255;
+  --color-danger: 255, 102, 102;
+  --color-warning: 255, 214, 165;
+  --color-success: 170, 200, 167;
+  --color-info: 180, 180, 180;
+
+  /* 背景色 */
+  --fill-default: 240, 248, 255;
+  --fill-secondary: 220, 240, 255;
+  --fill-dark: 30, 144, 255;
+  --fill-hover: 230, 245, 255;
+
+  /* 文字颜色 */
+  --text-default: 30, 30, 100;
+  --text-secondary: 60, 60, 130;
+  --text-tertiary: 150, 150, 200;
+  --text-light: 255, 255, 255;
+
+  /* 边框颜色 */
+  --border-default: 173, 216, 230;
+  --border-secondary: 100, 149, 237;
+
+  /* 阴影 */
+  --color-shadow: 30, 144, 255;
+}

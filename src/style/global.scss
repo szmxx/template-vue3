@@ -1,0 +1,56 @@
+@use './common/mixin' as *;
+@use './common/animation' as *;
+
+
+$duration: 0.3s;
+$timing: ease;
+
+html,
+body,
+#app {
+  @include scrollbar;
+  @apply bg-color font-sans w-full h-full text-base text-color;
+}
+
+*,
+::before,
+::after {
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    color $duration $timing,
+    background-color $duration $timing,
+    border-color $duration $timing;
+
+  @apply border-color;
+}
+
+// 添加View Transition API支持样式
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+// 为暗色主题添加滤镜效果
+.dark::view-transition-old(root) {
+  z-index: 9999;
+}
+
+.dark::view-transition-new(root) {
+  z-index: 1;
+}
+
+
+/* 主题切换特殊样式 */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.5s;
+}

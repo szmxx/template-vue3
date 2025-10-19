@@ -1,0 +1,27 @@
+:root.dark {
+  /* 主题色 */
+  --color-primary: 255, 165, 0;
+  --color-danger: 255, 102, 102;
+  --color-warning: 255, 214, 165;
+  --color-success: 170, 200, 167;
+  --color-info: 180, 180, 180;
+
+  /* 背景色 */
+  --fill-default: 30, 34, 45;
+  --fill-secondary: 22, 26, 36;
+  --fill-dark: 30, 34, 45;
+  --fill-hover: 45, 50, 65;
+
+  /* 文字颜色 */
+  --text-default: 235, 235, 235;
+  --text-secondary: 180, 180, 180;
+  --text-tertiary: 120, 120, 120;
+  --text-light: 255, 255, 255;
+
+  /* 边框颜色 */
+  --border-default: 45, 45, 45;
+  --border-secondary: 60, 60, 60;
+
+  /* 阴影 */
+  --color-shadow: 0, 0, 0;
+}

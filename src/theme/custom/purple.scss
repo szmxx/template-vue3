@@ -1,0 +1,27 @@
+:root.purple {
+  /* 主题色 */
+  --color-primary: 147, 112, 219;
+  --color-danger: 255, 102, 102;
+  --color-warning: 255, 214, 165;
+  --color-success: 170, 200, 167;
+  --color-info: 180, 180, 180;
+
+  /* 背景色 */
+  --fill-default: 250, 240, 255;
+  --fill-secondary: 240, 220, 255;
+  --fill-dark: 147, 112, 219;
+  --fill-hover: 245, 230, 255;
+
+  /* 文字颜色 */
+  --text-default: 80, 30, 100;
+  --text-secondary: 110, 60, 130;
+  --text-tertiary: 180, 150, 200;
+  --text-light: 255, 255, 255;
+
+  /* 边框颜色 */
+  --border-default: 221, 160, 221;
+  --border-secondary: 186, 85, 211;
+
+  /* 阴影 */
+  --color-shadow: 147, 112, 219;
+}

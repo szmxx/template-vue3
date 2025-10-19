@@ -1,0 +1,10 @@
+{
+  "hello": "Hello World",
+  "notFoundPage": {
+    "title": "404",
+    "heading": "Page Not Found",
+    "description": "Sorry, the page you visited does not exist.",
+    "goHome": "Go Home",
+    "goBack": "Go Back"
+  }
+}

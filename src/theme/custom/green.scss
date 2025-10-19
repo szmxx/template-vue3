@@ -1,0 +1,27 @@
+:root.green {
+  /* 主题色 */
+  --color-primary: 34, 139, 34;
+  --color-danger: 255, 102, 102;
+  --color-warning: 255, 214, 165;
+  --color-success: 170, 200, 167;
+  --color-info: 180, 180, 180;
+
+  /* 背景色 */
+  --fill-default: 245, 255, 245;
+  --fill-secondary: 225, 255, 225;
+  --fill-dark: 34, 139, 34;
+  --fill-hover: 240, 255, 240;
+
+  /* 文字颜色 */
+  --text-default: 30, 80, 30;
+  --text-secondary: 60, 110, 60;
+  --text-tertiary: 150, 180, 150;
+  --text-light: 255, 255, 255;
+
+  /* 边框颜色 */
+  --border-default: 144, 238, 144;
+  --border-secondary: 50, 205, 50;
+
+  /* 阴影 */
+  --color-shadow: 34, 139, 34;
+}

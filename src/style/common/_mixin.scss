@@ -1,0 +1,37 @@
+@mixin scrollbar {
+  & {
+    /* Firefox */
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.3) transparent;
+    overscroll-behavior: contain;
+    
+    /* IE */
+    scrollbar-face-color: #c1c1c1;
+    scrollbar-highlight-color: #e6e6e6;
+    scrollbar-track-color: #f1f1f1;
+    scrollbar-base-color: #f1f1f1;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  &::-webkit-scrollbar-track-piece {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.3);
+    
+    &:hover {
+      background: rgba(0, 0, 0, 0.5);
+    }
+  }
+  
+  &::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
